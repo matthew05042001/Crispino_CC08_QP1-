@@ -1,0 +1,81 @@
+*{
+   padding: 0;
+   margin: 0;
+}
+
+.header{
+    outline: 2px solid black;
+    text-align: center;
+    border-style:  2px solid black;
+    margin-top: 10px;
+    padding: 100px;
+    margin-bottom: 10px;
+
+}
+
+
+.footer{
+    outline: 2px solid black;
+    text-align: center;
+    border-style:  2px solid black;
+    padding: 100px;
+    
+    
+  
+
+}
+
+
+.nav{
+    text-decoration: none;
+    text-align: center;
+    outline: 2px solid black;
+    margin-bottom: 10px;
+    
+}
+
+
+.article{
+    float: left;
+    width: 60%;
+    outline: 2px solid black;
+    text-align: center;
+    height: 50vh;
+    margin-bottom: 10px;
+   
+    
+}
+
+.article2{
+    outline: 2px solid black;
+    float: left;
+    width: 40%;
+    text-align: center;
+    height: 50vh;
+    
+    
+   
+}
+
+
+.section{
+    float: left;
+    width: 60%;
+    outline: 2px solid black;
+    text-align: center;
+    height: 50vh;
+  
+    
+}
+
+
+
+.section2{
+    float: left;
+    width: 40%;
+    outline: 2px solid black;
+    text-align: center;
+    height: 50vh;
+    
+    
+}
